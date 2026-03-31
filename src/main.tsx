@@ -1,10 +1,3 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import "./index.css";
-import App from "./App.tsx";
-
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>
-);
+// Legacy Vite entry kept as a placeholder because file deletion is restricted
+// in this environment. Next.js App Router entry lives in src/app/page.tsx.
+export {};

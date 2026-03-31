@@ -1,7 +1,3 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-
-// https://vite.dev/config/
-export default defineConfig({
-  plugins: [react()],
-})
+// Legacy Vite config kept as a placeholder because file deletion is restricted
+// in this environment. The project now runs on Next.js 16.2.1.
+export default {};
